@@ -1,6 +1,6 @@
-[submodule "CAD"]
-	path = CAD
-	url = https://github.com/IgorTimofeev/CharlotteThermallerCAD.git
 [submodule "Firmware"]
 	path = Firmware
 	url = https://github.com/IgorTimofeev/CharlotteThermallerFirmware.git
+[submodule "Models"]
+	path = Models
+	url = https://github.com/IgorTimofeev/CharlotteThermallerModels.git
