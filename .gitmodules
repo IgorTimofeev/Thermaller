@@ -1,3 +1,6 @@
 [submodule "Models"]
 	path = Models
 	url = https://github.com/IgorTimofeev/ThermallerModels.git
+[submodule "Firmware"]
+	path = Firmware
+	url = https://github.com/IgorTimofeev/Thermaller-firmware.git
