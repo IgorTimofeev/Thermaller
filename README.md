@@ -65,6 +65,7 @@ connecting the charger, and so on. If something isn't working... git gud and try
 | TZT TP4056 1S battery charger module| 1 pcs| -  |
 | 300 kΩ and 100 kΩ resistors | 2 pcs | Will be used in voltage divider to measure battery charge |
 | 2N3904 NPN transistor | 1 pcs | Will be used to activate voltage divider |
+| SS12D00 power switch | 1 pcs | - |
 | 28-30 AWG wires| ~1 m| - |
 | PLA plastic for printing| ~200 g| -  |
 | M2x8mm (OD 3.5) threaded inserts| 8 pcs| Inner diameter: 2 mm, outer diameter: 3.5 mm, length: 8mm |
