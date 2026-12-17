@@ -9,7 +9,8 @@ This is a 3D-printable DIY thermal imager project based on the inexpensive `MLX9
 - Multiple color palettes with isotherms
 - Custimizable units of measurement (C/F/K)
 - Thermal image interpolation from 24x32 to 240x230 pixels
-- Adjustable sampling rate from 4 to 64 FPS
+- Adjustable sampling rate from 4 to 64 Hz
+- Fuckingly smooth UI with 60+ FPS thanks to the [YOBA](https://github.com/IgorTimofeev/YOBA) framework
 
 ### Showcase
 
@@ -74,11 +75,11 @@ connecting the charger, and so on. If something isn't working... git gud and try
 Once you're done printing the case, I don't think you'll have any more
 problems with assembly. But here are a few photos for reference:
 
-<img width="300" alt="IMG_20260520_173031" src="https://github.com/user-attachments/assets/f67fae14-1f95-4428-b29e-388b88198a12" />
 <img width="300" alt="IMG_20260520_174503" src="https://github.com/user-attachments/assets/e520aa9e-5345-4d89-9269-35009778dfeb" />
 <img width="300" alt="IMG_20260520_185612" src="https://github.com/user-attachments/assets/29bd1b80-9317-436e-bd16-95fe8e94196c" />
 <img width="300" alt="IMG_20260518_001649" src="https://github.com/user-attachments/assets/5abf6ae9-0f7a-4c87-b901-628e105b1213" />
 <img width="300" alt="IMG_20260518_160302" src="https://github.com/user-attachments/assets/8eed385e-553c-4061-b87a-846a7636e75a" />
-<img width="300" alt="IMG_20260520_183613" src="https://github.com/user-attachments/assets/2c736db6-d693-4bcc-9ef8-6965a9edf121" />
 <img width="300" alt="IMG_20260520_185423" src="https://github.com/user-attachments/assets/d9f5ee77-1261-4618-b1d4-38d45ce89362" />
+<img width="300" alt="IMG_20260520_183613" src="https://github.com/user-attachments/assets/2c736db6-d693-4bcc-9ef8-6965a9edf121" />
+<img width="300" alt="IMG_20260520_173031" src="https://github.com/user-attachments/assets/f67fae14-1f95-4428-b29e-388b88198a12" />
 
