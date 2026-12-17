@@ -1,6 +1,6 @@
 # About
 
-This is a 3D-printable DIY thermal imager project based on the inexpensive MLX90640 sensor, ESP32 S3 MCU and ST7789 display.
+This is a 3D-printable DIY thermal imager project based on the inexpensive `MLX90640` sensor, `ESP32-S3` MCU and `ST7789` display.
 
 ### Key Features:
 - Emissivity and reflected temperature configuration
