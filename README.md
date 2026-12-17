@@ -51,7 +51,7 @@ Something like this:
 
 <img width="300" alt="IMG_20260515_233600" src="https://github.com/user-attachments/assets/9a63a829-5b5a-4c95-9340-7480a71f5d48" />
 
-If everything's working, you can get down to the real work—printing the case,
+If everything's working, you can continue to printing the case,
 connecting the charger, and so on. If something isn't working... git gud and try to fix 🥰
 
 ### Full list of required stuff
