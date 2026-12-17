@@ -29,18 +29,19 @@ Next, clone the repo. It's logically divided into MCU firmware and model files f
 Be sure to **update the submodules** - otherwise, you'll end up with empty directories.
 
 ```
-git clone https://github.com/IgorTimofeev/Thermaller.git
+git clone https://github.com/IgorTimofeev/Thermaller.git thermaller_project_location
+cd thermaller_project_location
 git submodule update --init --recursive --remote
 ```
 
-To build the firmware from sources, you'll also need the ESP-IDF framework, version `6.0`.
-All parameters like pinout, SPI frequencies are located in the `Config.hpp` file.
+To build the firmware from sources, you'll need the ESP-IDF framework, version `6.0`.
+All parameters like pinout and I2C/SPI frequencies are located in the `Config.hpp` file.
 Feel free to change the values to match what you used when soldering.
 The minimal set of commands should look something like this:
 
 ```bash
-cd your_esp_idf_location\export.ps1
-cd thermaller_project_directory\
+esp_idf_location\export.ps1
+cd thermaller_project_location
 idf.py build flash monitor
 ```
 
