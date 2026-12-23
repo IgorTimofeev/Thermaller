@@ -3,21 +3,25 @@
 This is a 3D-printable DIY thermal imager project based on the inexpensive `MLX90640` sensor, `ESP32-S3` MCU and `ST7789` display.
 
 ### Key Features:
+
 - Emissivity and reflected temperature configuration
 - Histogram with automatic and manual range settings
 - Adjustable measurement area with hot/cold spots
+- Image capturing and gallery view
 - Multiple color palettes with isotherms
-- Custimizable units of measurement (C/F/K)
+- Customizable units of measurement (C/F/K)
 - Thermal image interpolation from 24x32 to 240x230 pixels
 - Adjustable sampling rate from 4 to 64 Hz
 - Fuckingly smooth UI with 60+ FPS thanks to the [YOBA](https://github.com/IgorTimofeev/YOBA) framework
 
 ### Showcase
 
-<img width="300" alt="IMG_20261216_192311" src="https://github.com/user-attachments/assets/2a55e532-2361-47ef-967f-6c0daf02af90" />
-<img width="300" alt="IMG_20261217_141730" src="https://github.com/user-attachments/assets/3c57cd4c-b22d-4685-b8b7-fd4b580c65aa" />
+<img width="300" alt="IMG_20261223_164715" src="https://github.com/user-attachments/assets/69aeb5a7-3d20-482d-aa2f-b220891ed686" />
 <img width="300" alt="IMG_20261216_042314" src="https://github.com/user-attachments/assets/e04c266c-1be0-407e-b50f-331dbb7a4dd2" />
 <img width="300" alt="IMG_20261216_042508" src="https://github.com/user-attachments/assets/b5fa07d5-f644-4fcf-a008-9689af77fa9b" />
+<img width="300" alt="IMG_20261223_164556" src="https://github.com/user-attachments/assets/fe9ce889-1c37-450e-80be-650f9a4c0abb" />
+<img width="300" alt="IMG_20261216_192311" src="https://github.com/user-attachments/assets/2a55e532-2361-47ef-967f-6c0daf02af90" />
+<img width="300" alt="IMG_20261217_141730" src="https://github.com/user-attachments/assets/3c57cd4c-b22d-4685-b8b7-fd4b580c65aa" />
 
 # Assembly guide
 
