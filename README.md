@@ -6,7 +6,9 @@ This is a 3D-printable DIY thermal imager project based on the inexpensive `MLX9
 
 - Emissivity and reflected temperature configuration
 - Histogram with automatic and manual range settings
+- Oscillogram with a customizable data source and refresh rate
 - Adjustable measurement area with hot/cold spots
+- Audible triggers with overheat/overcooling detection
 - Image capturing and gallery view
 - Multiple color palettes with isotherms
 - Customizable units of measurement (C/F/K)
