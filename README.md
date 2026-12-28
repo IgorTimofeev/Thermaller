@@ -67,11 +67,12 @@ connecting the charger, and so on. If something isn't working... git gud and try
 | ESP32-S3 nano | 1 pcs | -  |
 | MLX90640-BAB thermal sensor| 1 pcs| BAB have FOV of 55°, and BAA have 110°. For handheld thermal imaging puproses narrower one is just more comfortable  |
 | TZT 2.4" display module with ST7789 controller | 1 pcs| -  |
-| KY-023 joystick | 1 pcs  | Also known as "arduino joystick"  |
-| 102540 3.7 V li-ion battery| 1 pcs| -  |
-| TZT TP4056 1S battery charger module| 1 pcs| -  |
-| 300 kΩ and 100 kΩ resistors | 2 pcs | Will be used in voltage divider to measure battery charge |
-| 2N3904 NPN transistor | 1 pcs | Will be used to activate voltage divider |
+| KY-023 joystick | 1 pcs  | Can be also searched as "Arduino joystick"  |
+| 12085 16R passive buzzer | 1 pcs | Required for audible effects |
+| 102540 3.7 V li-ion battery| 1 pcs | - |
+| TZT TP4056 1S battery charger module| 1 pcs | -  |
+| 300 kΩ and 100 kΩ resistors | 2 pcs | Used in voltage divider to measure battery charge |
+| 2N3904 NPN transistor | 1 pcs | Activates voltage divider |
 | SS12D00 power switch | 1 pcs | - |
 | 28-30 AWG wires| ~1 m| - |
 | PLA plastic for printing| ~200 g| -  |
